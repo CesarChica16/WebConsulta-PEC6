@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="WebConsulta, red de consultas profesionales. Prototipo académico de diseño web.">
+  <title>Catálogo · WebConsulta</title>
+  <link rel="stylesheet" href="assets/estilos.css">
+  <script defer src="assets/datos.js"></script>
+  <script defer src="assets/app.js"></script>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="site-header">
+  <div class="shell header-inner">
+    <a class="brand" href="index.html" aria-label="WebConsulta, inicio"><span class="brand-mark" aria-hidden="true">W</span><span>WebConsulta<small>RED PROFESIONAL</small></span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-principal">Menú <span aria-hidden="true">☰</span></button>
+    <nav id="nav-principal" class="main-nav" aria-label="Navegación principal"><a href="index.html">Inicio</a><a href="catalogo.html" aria-current="page">Catálogo</a><a href="tokens.html">Tokens</a><a href="sobre-mi.html">Sobre mí</a>
+      <a class="button button-dark" href="crear-cuenta.html">Crear cuenta <span aria-hidden="true">↗</span></a>
+    </nav>
+  </div>
+</header>
+<main id="contenido"><section class="shell section page-intro"><p class="eyebrow">DIRECTORIO / 01</p><h1>Catálogo de profesionales</h1><p class="lead">Explora las categorías y compara perfiles por sus habilidades y valoraciones.</p>
+  <div class="reader reader-compact" aria-label="Guía de WebConsulta">
+    <div class="reader-top"><span>GUÍA / WEB CONSULTA</span><span id="slide-count">01 / 03</span></div>
+    <div class="reader-body"><div class="reader-title"><h2 id="slide-title">Encuentra un profesional</h2><div class="reader-arrows"><button type="button" id="prev-slide" aria-label="Guía anterior">←</button><button type="button" id="next-slide" aria-label="Guía siguiente">→</button></div></div>
+    <button type="button" class="text-button" id="toggle-guide" aria-expanded="false" aria-controls="guide-detail">Desplegar guía ↓</button><p id="guide-detail" hidden>Explora las categorías y compara las habilidades y valoraciones de cada perfil.</p></div>
+  </div>
+  <div class="section-heading catalog-heading"><div><p class="eyebrow">DIRECTORIO / ÁREAS</p><h2>Categorías</h2></div></div>
+  <div class="category-grid" id="catalog-categories"></div>
+  <div class="catalog-controls"><label>Buscar profesional o habilidad<input id="search" type="search" placeholder="Ej. diseño, HTML"></label><label>Categoría<select id="category-filter"><option value="">Todas las categorías</option></select></label><label>Ordenar<select id="sort"><option value="rating">Mejor valoración</option><option value="name">Nombre</option></select></label></div>
+  <div class="section-heading"><h2>Perfiles disponibles</h2><p id="result-count" aria-live="polite"></p></div>
+  <div class="profile-grid" id="catalog-profiles"></div>
+</section></main>
+<footer class="site-footer">
+  <div class="shell footer-grid">
+    <div><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">W</span><span>WebConsulta<small>RED PROFESIONAL</small></span></a><p>Un espacio para conectar preguntas con experiencia profesional.</p></div>
+    <div><h2>Explorar</h2><a href="catalogo.html">Catálogo</a><a href="tokens.html">Tokens</a><a href="sobre-mi.html">Mi perfil</a></div>
+    <div><h2>Proyecto</h2><p>PEC 6 · Prototipo académico con IA</p><p>Datos y pagos de demostración.</p></div>
+  </div>
+  <div class="shell footer-end"><span>© WebConsulta</span><span>DISEÑO WEB / PEC 06</span></div>
+</footer>
+</body>
+</html>

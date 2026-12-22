@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="WebConsulta, red de consultas profesionales. Prototipo académico de diseño web.">
+  <title>Crear cuenta · WebConsulta</title>
+  <link rel="stylesheet" href="assets/estilos.css">
+  <script defer src="assets/datos.js"></script>
+  <script defer src="assets/app.js"></script>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="site-header">
+  <div class="shell header-inner">
+    <a class="brand" href="index.html" aria-label="WebConsulta, inicio"><span class="brand-mark" aria-hidden="true">W</span><span>WebConsulta<small>RED PROFESIONAL</small></span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-principal">Menú <span aria-hidden="true">☰</span></button>
+    <nav id="nav-principal" class="main-nav" aria-label="Navegación principal"><a href="index.html">Inicio</a><a href="catalogo.html">Catálogo</a><a href="tokens.html">Tokens</a><a href="sobre-mi.html">Sobre mí</a>
+      <a class="button button-dark" href="crear-cuenta.html">Crear cuenta <span aria-hidden="true">↗</span></a>
+    </nav>
+  </div>
+</header>
+<main id="contenido"><section class="shell section page-intro narrow"><p class="eyebrow">CUENTA / REGISTRO</p><h1>Crea tu perfil</h1><p class="lead">Regístrate en esta demostración y recibe 10 tokens de bienvenida. Debes ser mayor de 18 años.</p>
+  <form class="panel form-stack" id="register-form">
+    <label>Nombre completo<input name="name" required maxlength="70" autocomplete="name"></label>
+    <label>Correo electrónico<input name="email" type="email" required maxlength="120" autocomplete="email"></label>
+    <label>Edad<input name="age" type="number" min="19" max="120" required></label>
+    <label>Profesión<select name="profession" id="register-profession" required><option value="">Selecciona una categoría</option></select></label>
+    <label>Habilidades <small>Sepáralas con comas.</small><input name="skills" required maxlength="180" placeholder="Ej. Identidad visual, Figma"></label>
+    <label>Foto de perfil obligatoria<input name="photo" type="file" accept="image/*" required></label>
+    <button class="button button-dark" type="submit">Crear cuenta y recibir tokens</button><p class="form-message" id="register-message" role="status"></p>
+  </form><p class="note">La cuenta y la foto se guardan solo en este navegador para la demo.</p></section></main>
+<footer class="site-footer">
+  <div class="shell footer-grid">
+    <div><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">W</span><span>WebConsulta<small>RED PROFESIONAL</small></span></a><p>Un espacio para conectar preguntas con experiencia profesional.</p></div>
+    <div><h2>Explorar</h2><a href="catalogo.html">Catálogo</a><a href="tokens.html">Tokens</a><a href="sobre-mi.html">Mi perfil</a></div>
+    <div><h2>Proyecto</h2><p>PEC 6 · Prototipo académico con IA</p><p>Datos y pagos de demostración.</p></div>
+  </div>
+  <div class="shell footer-end"><span>© WebConsulta</span><span>DISEÑO WEB / PEC 06</span></div>
+</footer>
+</body>
+</html>

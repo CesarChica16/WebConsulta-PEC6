@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="WebConsulta, red de consultas profesionales. Prototipo académico de diseño web.">
+  <title>Tokens · WebConsulta</title>
+  <link rel="stylesheet" href="assets/estilos.css">
+  <script defer src="assets/datos.js"></script>
+  <script defer src="assets/app.js"></script>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="site-header">
+  <div class="shell header-inner">
+    <a class="brand" href="index.html" aria-label="WebConsulta, inicio"><span class="brand-mark" aria-hidden="true">W</span><span>WebConsulta<small>RED PROFESIONAL</small></span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-principal">Menú <span aria-hidden="true">☰</span></button>
+    <nav id="nav-principal" class="main-nav" aria-label="Navegación principal"><a href="index.html">Inicio</a><a href="catalogo.html">Catálogo</a><a href="tokens.html" aria-current="page">Tokens</a><a href="sobre-mi.html">Sobre mí</a>
+      <a class="button button-dark" href="crear-cuenta.html">Crear cuenta <span aria-hidden="true">↗</span></a>
+    </nav>
+  </div>
+</header>
+<main id="contenido"><section class="shell section page-intro narrow"><p class="eyebrow">BILLETERA / TOKENS</p><h1>Adquiere tokens</h1><p class="lead">Cada token cuesta 0,10 €. Una consulta consume un token cuando la envías.</p>
+  <div class="panel wallet"><span>Saldo disponible</span><strong id="wallet-balance">—</strong><p id="wallet-account"></p></div>
+  <form class="panel form-stack" id="purchase-form">
+    <h2>Recarga de demostración</h2><p>El importe mínimo es 1 €. Esta versión simula el pago y no solicita datos de tarjeta.</p>
+    <label>Paquete<select id="amount" name="amount"><option value="1">10 tokens · 1 €</option><option value="5">50 tokens · 5 €</option><option value="10">100 tokens · 10 €</option></select></label>
+    <p id="purchase-total" class="total">1 € = 10 tokens</p>
+    <button class="button button-dark" type="submit">Simular recarga</button><p class="form-message" id="purchase-message" role="status"></p>
+  </form></section></main>
+<footer class="site-footer">
+  <div class="shell footer-grid">
+    <div><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">W</span><span>WebConsulta<small>RED PROFESIONAL</small></span></a><p>Un espacio para conectar preguntas con experiencia profesional.</p></div>
+    <div><h2>Explorar</h2><a href="catalogo.html">Catálogo</a><a href="tokens.html">Tokens</a><a href="sobre-mi.html">Mi perfil</a></div>
+    <div><h2>Proyecto</h2><p>PEC 6 · Prototipo académico con IA</p><p>Datos y pagos de demostración.</p></div>
+  </div>
+  <div class="shell footer-end"><span>© WebConsulta</span><span>DISEÑO WEB / PEC 06</span></div>
+</footer>
+</body>
+</html>

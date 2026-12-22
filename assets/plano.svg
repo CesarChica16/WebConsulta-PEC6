@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 390" fill="none">
+  <defs>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M20 0H0V20" fill="none" stroke="#244e86" stroke-opacity=".22" stroke-width=".7"/>
+    </pattern>
+  </defs>
+  <path fill="#dce8f8" d="M0 0h560v390H0z"/>
+  <path fill="url(#grid)" d="M0 0h560v390H0z"/>
+  <g stroke="#244e86" stroke-width="1">
+    <path d="M24 24h24m-12-12v24M512 24h24m-12-12v24M24 366h24m-12-12v24M512 366h24m-12-12v24"/>
+    <path d="M67 310h426M67 75h426M88 58v270M472 58v270" stroke-dasharray="4 5"/>
+  </g>
+  <g stroke="#172339" stroke-width="2" stroke-linejoin="round">
+    <path d="M100 104h264v181H100z" fill="#fff"/>
+    <path d="M100 104h264v28H100z" fill="#dce8f8"/>
+    <path d="M114 118h6m7 0h6m7 0h6"/>
+    <path d="M128 153h105v108H128z" fill="#dce8f8"/>
+    <circle cx="181" cy="188" r="20" fill="#fff"/>
+    <path d="M147 246c1-24 15-37 34-37s34 13 35 37" fill="#fff"/>
+    <path d="M252 162h88m-88 14h70m-70 14h80m-80 30h53m-53 12h74" stroke="#244e86"/>
+    <path d="M310 207h149v91H310z" fill="#fff"/>
+    <path d="M310 207h149v22H310z" fill="#172339"/>
+    <path d="M321 218h20" stroke="#dce8f8"/>
+    <path d="M327 244h92m-92 12h72m-72 12h83" stroke="#244e86"/>
+    <path d="M401 72h77v71h-57l-14 13v-13h-6z" fill="#fff"/>
+    <path d="m417 108 11 11 28-30" stroke-width="3"/>
+  </g>
+  <g fill="#244e86" font-family="monospace" font-size="9" letter-spacing="1">
+    <text x="52" y="46">FIG. 01</text>
+    <text x="354" y="329">CONSULTA / 01</text>
+    <text x="98" y="307">PERFIL PROFESIONAL</text>
+  </g>
+</svg>
