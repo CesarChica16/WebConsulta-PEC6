@@ -1,4 +1,4 @@
-/* WebConsulta · Base visual: blanco, tinta y azul. */
+/* Hi Help · Base visual: blanco, tinta y azul. */
 :root {
   --paper: #fff;
   --ink: #172339;
@@ -37,7 +37,7 @@ p + p { margin-top: .75rem; }
 .header-inner { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 1rem; position: relative; }
 .brand { display: inline-flex; align-items: center; gap: .7rem; text-decoration: none; font-size: 1.3rem; font-weight: 760; line-height: 1.1; letter-spacing: -.04em; }
 .brand small { display: block; margin-top: .2rem; font: 500 .62rem var(--mono); letter-spacing: .12em; }
-.brand-mark { width: 40px; height: 40px; background: var(--ink); color: var(--paper); display: grid; place-items: center; font: 700 1.3rem var(--mono); }
+.brand-icon { width: 44px; height: 44px; flex: 0 0 44px; }
 .menu-toggle, .button, .reader-arrows button { border: 1px solid var(--ink); background: var(--paper); color: var(--ink); font-weight: 650; }
 .menu-toggle, .button { display: inline-flex; align-items: center; justify-content: center; gap: .6rem; padding: .7rem 1.05rem; text-decoration: none; min-height: 44px; }
 .menu-toggle:hover, .button:hover, .reader-arrows button:hover { background: var(--blue); }
@@ -117,7 +117,6 @@ textarea { resize: vertical; }
 .request p { margin-block: .4rem; overflow-wrap: anywhere; }
 .request form { margin-top: .8rem; }
 .site-footer { background: var(--ink); color: var(--paper); padding-top: 2.5rem; }
-.site-footer .brand-mark { background: var(--blue); color: var(--ink); }
 .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 2rem; padding-bottom: 2rem; }
 .footer-grid h2 { font-size: 1rem; letter-spacing: 0; margin-bottom: .65rem; }
 .footer-grid p { margin-top: .7rem; max-width: 38ch; color: var(--blue); font-size: .9rem; }

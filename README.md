@@ -1,6 +1,6 @@
-# WebConsulta · PEC 6
+# Hi Help · PEC 6
 
-WebConsulta es un prototipo de una red de consultas profesionales. Permite explorar especialidades, consultar perfiles y simular el intercambio de preguntas por tokens. Esta es la versión desarrollada con ayuda de IA para la PEC 6.
+Hi Help es un prototipo de una red de consultas profesionales. Permite explorar especialidades, consultar perfiles y simular el intercambio de preguntas por tokens. Esta es la versión desarrollada con ayuda de IA para la PEC 6.
 
 ## Abrir el proyecto
 
@@ -71,8 +71,8 @@ El alumno indicó que no dispone del enlace de Figma. Como referencia se incluye
 
 ## Entrega
 
-Repositorio de GitHub: [WebConsulta-PEC6](https://github.com/CesarChica16/WebConsulta-PEC6). El repositorio es privado y requiere acceso autorizado.
+Repositorio de GitHub: [WebConsulta-PEC6](https://github.com/CesarChica16/WebConsulta-PEC6).
 
-Web publicada en Vercel: [Abrir WebConsulta](https://webconsulta-pec6-cesar-cei.vercel.app).
+Web publicada en Vercel: [Abrir Hi Help](https://webconsulta-pec6-cesar-cei.vercel.app).
 
 Antes de entregar, recorre la demo, revisa el código, realiza tus ajustes y completa la comparación y el registro de cambios con tu experiencia real.

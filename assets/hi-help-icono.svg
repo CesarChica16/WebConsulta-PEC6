@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="180" viewBox="0 0 180 180" role="img" aria-labelledby="title">
+  <title id="title">Hi Help, dos h redondeadas</title>
+  <rect x="4" y="4" width="172" height="172" rx="42" fill="#dce8f8"/>
+  <g fill="none" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M43 40v99m0-34c0-15 7-25 20-25 12 0 17 9 17 24v35" stroke="#172339"/>
+    <path d="M107 40v99m0-34c0-15 7-25 20-25 12 0 17 9 17 24v35" stroke="#244e86"/>
+  </g>
+</svg>
