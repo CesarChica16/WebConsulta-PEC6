@@ -71,8 +71,8 @@ El alumno indicó que no dispone del enlace de Figma. Como referencia se incluye
 
 ## Entrega
 
-Repositorio de GitHub: pendiente de publicar o enlazar por el alumno.
+Repositorio de GitHub: [WebConsulta-PEC6](https://github.com/CesarChica16/WebConsulta-PEC6). El repositorio es privado y requiere acceso autorizado.
 
-URL de la web publicada: pendiente si se utiliza GitHub Pages.
+Web publicada en Vercel: [Abrir WebConsulta](https://webconsulta-pec6-cesar-cei.vercel.app).
 
 Antes de entregar, recorre la demo, revisa el código, realiza tus ajustes y completa la comparación y el registro de cambios con tu experiencia real.
